@@ -26,7 +26,8 @@
       {
         "provider": "google",
         "ids": [
-          "gemini-4-carbon"
+          "gemini-4-carbon",
+          "gemini-4-hydrogen"
         ]
       }
     ]
